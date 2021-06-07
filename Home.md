@@ -2,6 +2,7 @@ Welcome to the LiteracyMapping wiki!
 
 Weekly Agendas
 
+- [[06.07.2021]]
 - [[05.31.2021]]
 - [[05.24.2021]]
 - [[05.17.2021]]
